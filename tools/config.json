@@ -1,0 +1,33 @@
+{
+ "n": 6078,
+ "name": "City Work & Income Chronicler",
+ "function": "Diary of odd jobs and day work",
+ "palette": "#60a5fa",
+ "layout": "ledger",
+ "port": 60780,
+ "defaults": [
+  60.0,
+  25.0,
+  5.0,
+  6.0
+ ],
+ "result": [
+  35,
+  5.83,
+  55.0,
+  41.67
+ ],
+ "inputs": [
+  "Work days to log in the diary",
+  "Days already logged",
+  "Days logged per week",
+  "Weeks of the diary"
+ ],
+ "outputs": [
+  "Still to log",
+  "Needed per week",
+  "Projected logged",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 18 h60 v84 H30 Z M30 38 h60 M30 58 h60 M30 78 h60\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"6\"/><circle cx=\"78\" cy=\"88\" r=\"14\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"6\"/><path d=\"M78 80 v16 M72 84 h10 M72 92 h10\" stroke=\"#60a5fa\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>"
+}
